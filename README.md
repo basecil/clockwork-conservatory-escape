@@ -1,10 +1,10 @@
 # The Clockwork Conservatory — a three-lock escape room
 
-![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)
-![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/basecil/clockwork-conservatory-escape/rank.svg)
-![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/basecil/clockwork-conservatory-escape/reward.svg)
+[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/basecil/clockwork-conservatory-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/basecil/clockwork-conservatory-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
-Entry for the make.fun bounty: https://make.fun/bounty/best-escape-room-game-20261221-1600
+Entry for the [make.fun bounty](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
 You are a little robot gardener locked in an inventor's conservatory at dusk.
 One room, one frame, three big locks on the door — a brass **padlock**, a
